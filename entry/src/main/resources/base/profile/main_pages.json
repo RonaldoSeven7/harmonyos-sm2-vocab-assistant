@@ -1,0 +1,18 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/LearnPage",
+    "pages/TestPage",
+    "pages/ProfilePage",
+    "pages/WordLearningPage",
+    "pages/SettingsPage",
+    "pages/WordBookPage",
+    "pages/UnlearnedWordPage",
+    "pages/LearningStatisticsPage",
+    "pages/LearningCalendarPage",
+    "pages/WordDetailPage",
+    "pages/AboutPage",
+    "pages/login",
+    "pages/NetPage"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "鸿蒙单词学习应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "单词学习应用入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "app"
+    },
+    {
+      "name": "app_name",
+      "value": "单词学习"
+    },
+    {
+      "name": "learn_tab",
+      "value": "学习"
+    },
+    {
+      "name": "test_tab",
+      "value": "测试"
+    },
+    {
+      "name": "profile_tab",
+      "value": "我的"
+    }
+  ]
+}
