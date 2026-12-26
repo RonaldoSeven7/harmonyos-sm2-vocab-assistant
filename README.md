@@ -25,7 +25,7 @@ flowchart LR
 | `entry/src/main/ets/pages/TestPage.ets` | 单词测验页面（680 行，选择/拼写题型） |
 | `entry/src/main/ets/components/` | 学习卡片、打卡日历、进度条、柱状图等复用组件 |
 | `api/src/` | 后端 Supabase 配置与认证路由/控制器（`auth.routes.ts`、`auth.controller.ts`） |
-| `PROJECT_DESIGN_DOCUMENT.md` | 完整课程设计文档 |
+| `PROJECT_DESIGN_DOCUMENT.md` | 系统架构与设计文档 |
 
 ## 运行与配置说明 / Quick Start
 
